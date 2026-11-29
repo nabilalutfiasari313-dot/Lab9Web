@@ -1,5 +1,13 @@
 # Lab9Web — Aplikasi PHP Modular & CRUD Pengguna
 
+## Identitas Mahasiswa
+* **Nama:** Nabila Lutfia Sari
+* **NIM:** 312510040
+* **Program Studi:** Teknik Informatika
+* **Universitas:** Universitas Pelita Bangsa
+
+---
+
 ## 1. Tujuan Project
 Project **Lab9Web** dibuat untuk menerapkan konsep pemrograman web modular menggunakan PHP dengan memisahkan *router* terpusat (`index.php`), konfigurasi (`config/`), fungsi bantu (`helpers/`), *template* tampilan (`views/`), *asset* (`assets/`), dan modul fitur (`modules/user/`), serta mengimplementasikan operasi CRUD (`Create`, `Read`, `Update`, `Delete`) dan penanganan halaman `404`.
 
@@ -71,31 +79,69 @@ Lab9Web/
 ## 7. Dokumentasi Hasil Praktikum (Screenshot)
 
 ### 1. Struktur Direktori Project (`Lab9Web`)
-![Struktur Direktori Lab9Web](screenshots/struktur-direktori.png)
+
+<img width="112" height="311" alt="Screenshot 2026-11-29 114232" src="https://github.com/user-attachments/assets/09761597-dbf6-43d4-b501-412d5d94263d" />
+
 * **Penjelasan:** Menampilkan susunan folder modular `assets`, `config`, `helpers`, `modules/user`, dan `views` beserta file `index.php`, `home.php`, `profil.php`, `kontak.php`, dan `README.md` di dalam *repository* `Lab9Web`.
 
 ### 2. Template Layout (`header.php` & `footer.php`) dan `assets/style.css`
-![Template Layout dan CSS](screenshots/template-css.png)
+
+<img width="644" height="366" alt="Screenshot 2026-11-28 154548" src="https://github.com/user-attachments/assets/232bac0e-fe58-41ff-ba20-e811331777dc" />
+<br>
+<img width="641" height="355" alt="Screenshot 2026-11-28 154721" src="https://github.com/user-attachments/assets/cd912633-e988-4117-9862-1c545bf9b1c3" />
+<br>
+<img width="644" height="351" alt="Screenshot 2026-11-28 154733" src="https://github.com/user-attachments/assets/6ef7331a-92c4-4dd9-b2ef-c45a2452c286" />
+
 * **Penjelasan:** Menunjukkan pemisahan bagian *header*, menu navigasi, dan *footer* ke folder `views/` serta pengaturan tampilan pada `assets/style.css` agar konsisten di seluruh halaman.
 
 ### 3. Fungsi Bantu (`helpers/functions.php`) dan Koneksi Database (`config/database.php`)
-![Helper dan Config Database](screenshots/helper-config.png)
+
+<img width="497" height="256" alt="Screenshot 2026-11-28 160335" src="https://github.com/user-attachments/assets/015bd238-e453-4522-b64b-486906ef4365" />
+<br>
+<img width="643" height="362" alt="Screenshot 2026-11-28 160346" src="https://github.com/user-attachments/assets/a82436ee-7e24-4cfe-a79d-adfdfc1c05dc" />
+<br>
+<img width="634" height="351" alt="Screenshot 2026-11-28 160358" src="https://github.com/user-attachments/assets/a84c45bc-538e-4ea3-839c-12dbcc4fa5b0" />
+<br>
+<img width="641" height="364" alt="Screenshot 2026-11-28 160408" src="https://github.com/user-attachments/assets/4e6084fc-4c69-4fee-b711-3ec644915c00" />
+
 * **Penjelasan:** Menunjukkan konfigurasi koneksi database dan fungsi-fungsi bantu dipisahkan agar mudah dipakai ulang di berbagai modul tanpa duplikasi kode.
 
 ### 4. Routing Utama (`index.php`)
-![Routing Utama index.php](screenshots/routing-index.png)
+
+<img width="647" height="346" alt="Screenshot 2026-11-29 115231" src="https://github.com/user-attachments/assets/face9f8a-9e96-44f0-ac48-db0035f70d26" />
+
 * **Penjelasan:** Menunjukkan `index.php` sebagai *front controller* / *router* terpusat yang memvalidasi parameter `?page=` menggunakan daftar rute (`$routes`), memuat *layout*, serta mengarahkan rute tidak valid ke halaman `404`.
 
 ### 5. Halaman Utama / Dashboard (`index.php`)
-![Halaman Dashboard](screenshots/dashboard.png)
+
+<img width="635" height="363" alt="Screenshot 2026-11-28 173651" src="https://github.com/user-attachments/assets/04478406-8e3e-43f0-b533-9fd1a434ef71" />
+
 * **Penjelasan:** Membuktikan akses awal ke `http://localhost/Lab9Web/index.php` menampilkan halaman *dashboard* (*"Selamat Datang di Aplikasi PHP Modular"*) lengkap dengan *header*, navigasi, dan *footer*.
 
 ### 6. Halaman Error 404 (`?page=ngasal`)
-![Halaman Error 404](screenshots/error-404.png)
+
+<img width="651" height="361" alt="Screenshot 2026-11-28 173746" src="https://github.com/user-attachments/assets/c792fe27-6c71-4de0-b083-e699bdca4a18" />
+
 * **Penjelasan:** Membuktikan rute yang tidak terdaftar pada `$routes` dialihkan ke `views/404.php` (*"404 - Halaman Tidak Ditemukan"*) dengan *layout* aplikasi yang tetap rapi.
 
 ### 7. Hasil Pengujian CRUD Data Pengguna (`user/list`, `add`, `edit`, `delete`)
-![Hasil Pengujian CRUD Pengguna](screenshots/crud-user.png)
+
+<img width="647" height="360" alt="Screenshot 2026-11-28 165639" src="https://github.com/user-attachments/assets/455b1846-1999-441b-816b-c2bb1e549888" />
+<br>
+<img width="646" height="370" alt="Screenshot 2026-11-28 165742" src="https://github.com/user-attachments/assets/baac1115-4f12-43f2-9a88-797d0981b096" />
+<br>
+<img width="643" height="397" alt="Screenshot 2026-11-28 165758" src="https://github.com/user-attachments/assets/4b2fb82f-d43c-4093-abc7-a5e53a07bb22" />
+<br>
+<img width="649" height="374" alt="Screenshot 2026-11-28 165830" src="https://github.com/user-attachments/assets/426f1bca-374c-4346-8e51-841f7f739a73" />
+<br>
+<img width="647" height="400" alt="Screenshot 2026-11-28 165840" src="https://github.com/user-attachments/assets/562b0cf9-33a4-4c33-af78-5fc1a17cd3d8" />
+<br>
+<img width="662" height="433" alt="Screenshot 2026-11-28 165855" src="https://github.com/user-attachments/assets/16da4ab9-9aab-4340-a90e-cf4eba397a06" />
+<br>
+<img width="637" height="364" alt="Screenshot 2026-11-28 165905" src="https://github.com/user-attachments/assets/bf0e3a65-f7b6-4e9d-b6d6-702cf7b9538a" />
+<br>
+<img width="650" height="378" alt="Screenshot 2026-11-28 171147" src="https://github.com/user-attachments/assets/f511879c-bb52-45e7-8845-033f11c543f0" />
+
 * **Penjelasan:** Menampilkan halaman **Data Pengguna** (`?page=user/list`) beserta hasil pengujian tambah (`user/add`), ubah (`user/edit`), dan hapus (`user/delete`) data pengguna yang terhubung dengan database.
 
 ## 8. Kendala dan Cara Mengatasinya
